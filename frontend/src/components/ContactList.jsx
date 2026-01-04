@@ -385,6 +385,7 @@ const ContactList = () => {
                   contact from your list.
                 </p>
               </div>
+              
 
               {/* Buttons */}
               <div className="flex flex-col-reverse sm:flex-row gap-3 mt-6">
